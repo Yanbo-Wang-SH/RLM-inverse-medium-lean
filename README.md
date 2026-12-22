@@ -1,5 +1,7 @@
 # RLM-inverse-medium-lean
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25528664.svg)](https://doi.org/10.5281/zenodo.25528664)
+
 Lean 4 + Mathlib formalization accompanying the paper
 
 > **Sharp stability estimates and recursive linearization for the one-dimensional multi-frequency inverse medium problem**
@@ -123,7 +125,7 @@ Some comments in the sources are in Chinese.
 ## Citation
 
 If you use this code, please cite the paper (see `CITATION.cff`, or the "Cite this repository"
-button on GitHub). An archived version with a DOI is available on Zenodo.
+button on GitHub). Archived on Zenodo: DOI [10.5281/zenodo.25528664](https://doi.org/10.5281/zenodo.25528664) (all versions; v1.0.0: [10.5281/zenodo.25528665](https://doi.org/10.5281/zenodo.25528665)).
 
 ## License
 
