@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "RLM-inverse-medium-lean: Lean 4 formalization of 'Sharp stability estimates and recursive linearization for the one-dimensional multi-frequency inverse medium problem'"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Yanbo
+    email: ybwang@fudan.edu.cn
+repository-code: "https://github.com/Yanbo-Wang-SH/RLM-inverse-medium-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - inverse medium problem
+  - recursive linearization
+  - Helmholtz equation
+  - stability estimates
+preferred-citation:
+  type: article
+  title: "Sharp stability estimates and recursive linearization for the one-dimensional multi-frequency inverse medium problem"
+  authors:
+    - family-names: Wang
+      given-names: Yanbo
+    - family-names: Liao
+      given-names: Dan
+  year: 2026

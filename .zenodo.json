@@ -1,0 +1,20 @@
+{
+  "title": "RLM-inverse-medium-lean: Lean 4 formalization of \"Sharp stability estimates and recursive linearization for the one-dimensional multi-frequency inverse medium problem\"",
+  "upload_type": "software",
+  "description": "Lean 4 + Mathlib formalization of the theorems, propositions and corollaries of the paper \"Sharp stability estimates and recursive linearization for the one-dimensional multi-frequency inverse medium problem\" by Y. Wang and D. Liao, for all Sobolev exponents s > 7/2. The README lists the Lean theorem for each statement and the differences in formulation. No sorry; only the standard axioms propext, Classical.choice, Quot.sound.",
+  "creators": [
+    {
+      "name": "Wang, Yanbo"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "inverse medium problem",
+    "recursive linearization",
+    "Helmholtz equation",
+    "stability estimates"
+  ]
+}
